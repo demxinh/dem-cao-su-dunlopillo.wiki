@@ -6,7 +6,7 @@ Dunlopillo là thương hiệu về các sản phẩm chăm sóc giấc ngủ da
 
 Xem thêm: [Những bí quyết mua đệm cao su Dunlopillo chính hãng](https://www.linkedin.com/pulse/những-bí-quyết-mua-đệm-cao-su-dunlopillo-chính-hãng-sỹ-nguyễn/)
 
-Tất cả những chiếc đệm cao su của Dunlopillo đều được làm từ 100% mủ cao su nguyên chất, không hề pha lẫn bất kỳ tạp chất nào nên cực kỳ an toàn với sức khỏe người dùng và thân thiện với môi trường sống.
+Tất cả những chiếc đệm cao su của Dunlopillo đều được làm từ **100% mủ cao su nguyên chất**, không hề pha lẫn bất kỳ tạp chất nào nên cực kỳ an toàn với sức khỏe người dùng và thân thiện với môi trường sống.
 Vải bọc của đệm cao su đến từ Dunlopillo được làm từ chất liệu Cool Max giúp chăm sóc làn da người dùng và điều hòa thân nhiệt một cách hiệu quả nhất đồng thời loại bỏ những quan niệm thường thấy của mọi người về việc dùng đệm lò xo sẽ gây ra sự bí bách và khó chịu.
 
 ## Những dòng đệm cao su Dunlopillo nổi bật nhất hiện nay
